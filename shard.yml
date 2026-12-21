@@ -1,0 +1,10 @@
+name: ara3253
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Shoemaking Technique Coach — builds a timed step-by-step session plan for shoemaking practice, with rest blocks (ARA 3253, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3253:
+    main: src/main.cr
