@@ -1,0 +1,33 @@
+{
+ "n": 3253,
+ "name": "Shoemaking Technique Coach",
+ "function": "builds a timed step-by-step session plan for shoemaking practice, with rest blocks",
+ "palette": "#fb7185",
+ "layout": "ledger",
+ "port": 32530,
+ "defaults": [
+  8.0,
+  45.0,
+  10.0,
+  3.0
+ ],
+ "result": [
+  430.0,
+  21.5,
+  360.0,
+  16.28
+ ],
+ "inputs": [
+  "Steps in the session",
+  "Minutes per step",
+  "Rest between steps (min)",
+  "Sessions planned"
+ ],
+ "outputs": [
+  "Minutes per session",
+  "Total practice hours",
+  "Focused work (min/session)",
+  "Rest share (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M15 78 #fb718535 78 48 55 62 48 L78 62 #fb718592 66 104 70 105 82 V90 H15Z\" fill=\"#fb7185\"/></svg>"
+}
